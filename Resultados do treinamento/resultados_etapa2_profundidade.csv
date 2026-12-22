@@ -1,0 +1,4 @@
+modelo,variacao,n_arvores,max_depth,pr_auc_kfold
+LightGBM,v6_combinacoes_categoricas,150,5,0.45149297196949123
+XGBoost,v0_base,100,6,0.45098116846768016
+CatBoost,v4_novas_features,390,6,0.4546427511425197

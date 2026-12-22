@@ -1,0 +1,43 @@
+{
+  "modelo": "CatBoost",
+  "variacao": "v4_novas_features",
+  "n_arvores": 390,
+  "max_depth": 6,
+  "learning_rate": 0.05,
+  "variaveis": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "balance",
+    "housing",
+    "loan",
+    "contact",
+    "day",
+    "month",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "contatado_antes",
+    "dividas",
+    "saldo_negativo"
+  ],
+  "categoricas": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "poutcome",
+    "dividas"
+  ],
+  "seed": 42,
+  "pr_auc_kfold": 0.4546427511425197,
+  "pr_auc_holdout": 0.45903748735159927,
+  "roc_auc_holdout": 0.8039961506274169
+}
