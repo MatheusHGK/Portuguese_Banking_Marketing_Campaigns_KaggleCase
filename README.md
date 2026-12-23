@@ -1,4 +1,4 @@
-# Case Comgas — Priorização de clientes para campanha de marketing bancário
+# Case  — Priorização de clientes para campanha de marketing bancário
 
 Case técnico de modelagem em Python com a base **Bank Marketing** ([Kaggle](https://www.kaggle.com/datasets/abdelazizsami/bank-marketing), `bank-full.csv`, 45.211 clientes). O objetivo é prever quais clientes têm mais chance de **contratar um depósito a prazo** depois de uma ligação de telemarketing e, com isso, **ordenar a lista da campanha** para ligar primeiro para quem tem mais chance de comprar.
 
